@@ -1,0 +1,8 @@
+# Muhammad Burhan Yasir
+> Also known as Burhan Yasir. Pakistani writer, software developer and founder from Faisalabad, Pakistan. BSCS student at National University of Modern Languages (NUML), Faisalabad Campus.
+- Author of the psychological thriller novel "The Return of Sophie Lane" (https://burhantrade7.gumroad.com/l/ylybzn)
+- Builder of BurFlow, a multi-tenant AI sales agent platform (https://bur-flow.vercel.app/)
+- Founder of WagBreeze Australia, an online pet store
+- LinkedIn: https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/
+- GitHub: https://github.com/burhanyasir
+Skills: React, JavaScript, HTML, CSS, Shopify, artificial intelligence, retrieval-augmented generation.
