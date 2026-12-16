@@ -17,30 +17,98 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Muhammad Burhan Yasir",
-  "alternateName": ["Burhan Yasir", "Burhan"],
-  "url": "https://burhanyasir.github.io/my-freelance-portfolio/",
-  "image": "https://avatars.githubusercontent.com/u/142167941?v=4",
-  "jobTitle": ["Writer", "Software Developer", "Founder"],
-  "description": "Pakistani writer, software developer and founder. Author of the psychological thriller The Return of Sophie Lane, builder of BurFlow, an AI sales agent platform, and founder of WagBreeze Australia.",
-  "nationality": "Pakistani",
-  "alumniOf": {
-    "@type": "CollegeOrUniversity",
-    "name": "National University of Modern Languages (NUML), Faisalabad Campus"
-  },
-  "knowsAbout": ["React", "JavaScript", "HTML", "CSS", "Shopify", "Artificial Intelligence", "Retrieval-Augmented Generation", "Fiction Writing"],
-  "sameAs": [
-    "https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/",
-    "https://github.com/burhanyasir"
-  ],
-  "author": {
-    "@type": "Book",
-    "name": "The Return of Sophie Lane",
-    "genre": "Psychological thriller",
-    "inLanguage": "en",
-    "url": "https://burhantrade7.gumroad.com/l/ylybzn"
-  }
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://burhanyasir.github.io/my-freelance-portfolio/#person",
+      "name": "Muhammad Burhan Yasir",
+      "alternateName": [
+        "Burhan Yasir",
+        "Burhan"
+      ],
+      "url": "https://burhanyasir.github.io/my-freelance-portfolio/",
+      "image": "https://avatars.githubusercontent.com/u/142167941?v=4",
+      "jobTitle": [
+        "Writer",
+        "Software Developer",
+        "Founder"
+      ],
+      "nationality": "Pakistani",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Faisalabad, Pakistan"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "National University of Modern Languages (NUML), Faisalabad Campus"
+      },
+      "knowsAbout": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Shopify",
+        "Artificial Intelligence",
+        "Retrieval-Augmented Generation",
+        "Fiction Writing"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/",
+        "https://github.com/burhanyasir",
+        "https://burhantrade7.gumroad.com/l/ylybzn",
+        "https://bur-flow.vercel.app/"
+      ],
+      "description": "Pakistani writer, software developer and founder. Author of the psychological thriller The Return of Sophie Lane, builder of BurFlow, an AI sales agent platform, and founder of WagBreeze Australia.",
+      "mainEntityOfPage": "https://burhanyasir.github.io/my-freelance-portfolio/",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "About Muhammad Burhan Yasir",
+          "url": "https://burhanyasir.github.io/my-freelance-portfolio/about.html"
+        },
+        {
+          "@type": "Book",
+          "name": "The Return of Sophie Lane",
+          "genre": "Psychological thriller",
+          "inLanguage": "en",
+          "url": "https://burhantrade7.gumroad.com/l/ylybzn"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "BurFlow",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://bur-flow.vercel.app/"
+        },
+        {
+          "@type": "Organization",
+          "name": "WagBreeze Australia",
+          "url": "https://wagbreeze-au.myshopify.com"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://burhanyasir.github.io/my-freelance-portfolio/#website",
+      "url": "https://burhanyasir.github.io/my-freelance-portfolio/",
+      "name": "Muhammad Burhan Yasir",
+      "alternateName": "Burhan Yasir",
+      "publisher": {
+        "@id": "https://burhanyasir.github.io/my-freelance-portfolio/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://burhanyasir.github.io/my-freelance-portfolio/#profilepage",
+      "url": "https://burhanyasir.github.io/my-freelance-portfolio/",
+      "name": "Muhammad Burhan Yasir (Burhan Yasir) \u2014 Writer, Developer & Founder",
+      "mainEntity": {
+        "@id": "https://burhanyasir.github.io/my-freelance-portfolio/#person"
+      },
+      "isPartOf": {
+        "@id": "https://burhanyasir.github.io/my-freelance-portfolio/#website"
+      }
+    }
+  ]
 }
 </script>
 <style>
@@ -79,9 +147,12 @@
     agent platform on the other. He studies Computer Science at the National University of Modern
     Languages (NUML), Faisalabad Campus, and writes fiction that asks what people hide, and why.</p>
     <nav>
+      <a href="about.html">About</a>
+      <a href="book.html">The Book</a>
+      <a href="burflow.html">BurFlow</a>
+      <a href="wagbreeze.html">WagBreeze</a>
       <a href="https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/">LinkedIn</a>
       <a href="https://github.com/burhanyasir">GitHub</a>
-      <a href="https://burhantrade7.gumroad.com/l/ylybzn">The Book</a>
     </nav>
   </header>
 
@@ -93,7 +164,7 @@
       <p>A woman who vanished. A return nobody can explain. <em>The Return of Sophie Lane</em> is
       Burhan Yasir's psychological thriller about disappearance, memory, and the versions of
       ourselves we bury to survive. Available as an ebook, with wider store distribution in progress.</p>
-      <p style="margin-top:12px"><a href="https://burhantrade7.gumroad.com/l/ylybzn">Read it on Gumroad →</a></p>
+      <p style="margin-top:12px"><a href="book.html">About the book →</a> · <a href="https://burhantrade7.gumroad.com/l/ylybzn">Read it on Gumroad →</a></p>
     </div>
   </section>
 
@@ -107,14 +178,14 @@
       responses — qualifying leads, capturing enquiries, and handling booking requests. Built with
       React, TypeScript, and retrieval-augmented generation (hybrid BM25 + vector retrieval with
       response verification).</p>
-      <p style="margin-top:12px"><a href="https://bur-flow.vercel.app/">bur-flow.vercel.app →</a></p>
+      <p style="margin-top:12px"><a href="burflow.html">About BurFlow →</a> · <a href="https://bur-flow.vercel.app/">bur-flow.vercel.app →</a></p>
     </div>
     <div class="card">
       <div class="meta">E-commerce · Australia</div>
       <h3>WagBreeze Australia</h3>
       <p>A pet store for Australian summers — cooling products that help dogs and cats stay
       comfortable in the heat, shipped free Australia-wide.</p>
-      <p style="margin-top:12px"><a href="https://wagbreeze-au.myshopify.com">wagbreeze-au.myshopify.com →</a></p>
+      <p style="margin-top:12px"><a href="wagbreeze.html">About WagBreeze →</a> · <a href="https://wagbreeze-au.myshopify.com">wagbreeze-au.myshopify.com →</a></p>
     </div>
   </section>
 
@@ -128,7 +199,7 @@
       one correct answer at a time.</p>
       <p style="margin-top:12px">He is open to remote frontend development roles and internships, and
       to conversations about his book and his products.</p>
-      <p style="margin-top:12px"><a href="https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/">Connect on LinkedIn →</a></p>
+      <p style="margin-top:12px"><a href="about.html">More about Muhammad Burhan Yasir →</a> · <a href="https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/">Connect on LinkedIn →</a></p>
     </div>
   </section>
 
