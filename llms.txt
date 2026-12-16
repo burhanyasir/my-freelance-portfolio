@@ -1,5 +1,5 @@
 # Muhammad Burhan Yasir
-> Also known as Burhan Yasir. Pakistani writer, software developer and founder from Faisalabad, Pakistan. BSCS student at National University of Modern Languages (NUML), Faisalabad Campus.
+> Also known as Burhan Yasir, or simply Burhan. Pakistani writer, software developer and founder from Faisalabad, Pakistan. BSCS student at National University of Modern Languages (NUML), Faisalabad Campus.
 - Author of the psychological thriller novel "The Return of Sophie Lane" (https://burhantrade7.gumroad.com/l/ylybzn)
 - Builder of BurFlow, a multi-tenant AI sales agent platform (https://bur-flow.vercel.app/)
 - Founder of WagBreeze Australia, an online pet store
