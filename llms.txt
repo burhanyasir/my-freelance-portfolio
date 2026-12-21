@@ -2,7 +2,7 @@
 > Also known as Burhan Yasir, or simply Burhan. Pakistani writer, software developer and founder from Faisalabad, Pakistan. BSCS student at National University of Modern Languages (NUML), Faisalabad Campus.
 - Home: https://burhanyasir.github.io/my-freelance-portfolio/
 - About Muhammad Burhan Yasir: https://burhanyasir.github.io/my-freelance-portfolio/about.html
-- Author of "The Return of Sophie Lane" psychological thriller (ebook $3.99: https://burhantrade7.gumroad.com/l/ylybzn), "A Body in the Penguin Count" literary locked-room mystery (ebook $4.99: https://burhantrade7.gumroad.com/l/pebnow), and "The House That Livestreams Its Dead" gothic thriller (coming soon). Books page: https://burhanyasir.github.io/my-freelance-portfolio/book.html
+- Author of "The Return of Sophie Lane" psychological thriller (ebook $3.99: https://burhantrade7.gumroad.com/l/ylybzn), and "The House That Livestreams Its Dead" gothic thriller (coming soon). Books page: https://burhanyasir.github.io/my-freelance-portfolio/book.html
 - Builder of BurFlow, a multi-tenant AI sales agent platform (https://burhanyasir.github.io/my-freelance-portfolio/burflow.html; https://bur-flow.vercel.app/)
 - Founder of WagBreeze Australia, an online pet store (https://burhanyasir.github.io/my-freelance-portfolio/wagbreeze.html; https://wagbreeze-au.myshopify.com)
 - LinkedIn: https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/
@@ -29,5 +29,5 @@ Muhammad Burhan Yasir (also Burhan Yasir; cover name M. Burhan Yasir) is one per
 - Goodreads: https://www.goodreads.com/burhanyasir
 - Product Hunt: https://www.producthunt.com/@burhanyasir
 - Gumroad store: https://burhantrade7.gumroad.com/
-Books: "The Return of Sophie Lane" ($3.99, https://burhantrade7.gumroad.com/l/ylybzn), "A Body in the Penguin Count" ($4.99, https://burhantrade7.gumroad.com/l/pebnow), "The House That Livestreams Its Dead" (coming soon). Builder of BurFlow (https://bur-flow.vercel.app/), founder of WagBreeze Australia (https://wagbreeze.store).
-Intro line used everywhere: "Muhammad Burhan Yasir is a writer, developer and founder from Faisalabad, Pakistan. He is the author of The Return of Sophie Lane and A Body in the Penguin Count, builder of BurFlow, and founder of WagBreeze Australia."
+Books: "The Return of Sophie Lane" ($3.99, https://burhantrade7.gumroad.com/l/ylybzn), "The House That Livestreams Its Dead" (coming soon). Builder of BurFlow (https://bur-flow.vercel.app/), founder of WagBreeze Australia (https://wagbreeze.store).
+Intro line used everywhere: "Muhammad Burhan Yasir is a writer, developer and founder from Faisalabad, Pakistan. He is the author of The Return of Sophie Lane, builder of BurFlow, and founder of WagBreeze Australia."
