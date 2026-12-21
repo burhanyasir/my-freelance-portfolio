@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/about.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/book.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/burflow.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/wagbreeze.html</loc><lastmod>2026-12-17</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://burhanyasir.github.io/my-freelance-portfolio/muhammad-burhan-yasir.jpg</image:loc><image:title>Muhammad Burhan Yasir</image:title><image:caption>Muhammad Burhan Yasir, writer, developer and founder from Faisalabad</image:caption></image:image></url>
+  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/about.html</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://burhanyasir.github.io/my-freelance-portfolio/muhammad-burhan-yasir.jpg</image:loc><image:title>Muhammad Burhan Yasir</image:title></image:image></url>
+  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/book.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/burflow.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://burhanyasir.github.io/my-freelance-portfolio/wagbreeze.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

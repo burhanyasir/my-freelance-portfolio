@@ -7,6 +7,10 @@
 - Founder of WagBreeze Australia, an online pet store (https://burhanyasir.github.io/my-freelance-portfolio/wagbreeze.html; https://wagbreeze-au.myshopify.com)
 - LinkedIn: https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/
 - GitHub: https://github.com/burhanyasir
+- Photo: https://burhanyasir.github.io/my-freelance-portfolio/muhammad-burhan-yasir.jpg
+- Product Hunt: https://www.producthunt.com/@burhanyasir
+- Goodreads: https://www.goodreads.com/burhanyasir
+- Instagram: https://www.instagram.com/itx_burhan_5/
 Skills: React, JavaScript, HTML, CSS, Shopify, artificial intelligence, retrieval-augmented generation.
 
 ## Identity note
