@@ -7,3 +7,4 @@
 - Founder of WagBreeze Australia
 - BSCS student at NUML Faisalabad Campus
 - LinkedIn: https://www.linkedin.com/in/muhammad-burhan-yasir-0009071b0/ · GitHub: https://github.com/burhanyasir
+- Email: burflow2026@gmail.com
